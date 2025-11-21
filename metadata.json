@@ -1,0 +1,5 @@
+{
+  "name": "Triagem de Currículos com IA",
+  "description": "Uma aplicação para triagem e classificação de currículos em PDF usando IA para otimizar o processo de recrutamento.",
+  "requestFramePermissions": []
+}
